@@ -22,7 +22,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip MyGallery_Android_MVP.zip -d source
+        run: unzip MyGallery_PublicStarter.zip -d source
 
       - name: Build APK
         run: gradle -p source assembleDebug
